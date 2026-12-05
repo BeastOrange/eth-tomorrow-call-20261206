@@ -1,5 +1,6 @@
 """Write the ETH tomorrow price call entry to the first writable output path."""
 
+# The embedded forecast is a single-view call based on thin weekend liquidity and a liquidation cascade thesis, with a precise invalidation level.
 from pathlib import Path
 import sys
 
